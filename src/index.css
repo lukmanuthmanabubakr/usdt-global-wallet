@@ -1,0 +1,10 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; }
+
+:root {
+  --teal: #00b4b0;
+  --teal2: #008f8c;
+}
